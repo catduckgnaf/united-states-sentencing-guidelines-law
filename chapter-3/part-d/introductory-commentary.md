@@ -11,7 +11,3 @@ The Commission first designed these rules primarily based on the more commonly p
 In 2026, the Commission revised Chapter Three, Part D to simplify the multiple count rules while maintaining the goals and principles of the original rules. The current rules still combine offenses to which the applicable Chapter Two guideline is primarily based on the total amount of harm or loss, the quantity of a substance involved, or some other measure of aggregate harm. However, to simplify the process for assigning incremental punishment in certain cases, the current rules set forth one rule that was developed based on the situations where incremental punishment applied most frequently under the original rules and the average increase involved in those cases. This rule provides for incremental offense-level increases to multiple counts involving different victims or the same victim on different occasions, such as multiple counts of murder, assault, robbery, and sexual abuse, based solely on the number of counts instead of a unit system.
 
 Historical Note: Effective November 1, 1987. Amended effective November 1, 1989 (amendment 121); November 1, 2007 (amendment 707); November 1, 2023 (amendment 824); November 1 , 2026 (amendment 840).
-
-## Source
-
-U.S. Sentencing Commission, Guidelines Manual (2026 edition, effective 2026-11-01), annotated: https://www.ussc.gov/guidelines/2026-guidelines-manual/annotated-2026-chapter-3
