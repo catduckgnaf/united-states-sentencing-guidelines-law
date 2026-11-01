@@ -67,7 +67,3 @@ Historical Note: Effective November 1, 1990 (amendment 362). Amended effective N
 §§7A1.1–7A1.4 [Deleted]
 
 Historical Note: Sections 7A1.1 (Reporting of Violations of Probation and Supervised Release), 7A1.2 (Revocation of Probation), 7A1.3 (Revocation of Supervised Release), and 7A1.4 (No Credit for Time Under Supervision), effective November 1, 1987, were deleted as part of an overall revision of this chapter effective November 1, 1990 (amendment 362).
-
-## Source
-
-U.S. Sentencing Commission, Guidelines Manual (2026 edition, effective 2026-11-01), annotated: https://www.ussc.gov/guidelines/2026-guidelines-manual/annotated-2026-chapter-7
