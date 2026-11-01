@@ -9,7 +9,3 @@ This part provides adjustments to the offense level based upon the role the defe
 When an offense is committed by more than one participant, §3B1.1 or §3B1.2 (or neither) may apply. Section 3B1.3 may apply to offenses committed by any number of participants.
 
 Historical Note: Effective November 1, 1987. Amended effective November 1, 1990 (amendment 345); November 1, 1992 (amendment 456); November 1, 2023 (amendment 824).
-
-## Source
-
-U.S. Sentencing Commission, Guidelines Manual (2026 edition, effective 2026-11-01), annotated: https://www.ussc.gov/guidelines/2026-guidelines-manual/annotated-2026-chapter-3
