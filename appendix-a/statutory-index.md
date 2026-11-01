@@ -2,6 +2,8 @@
 
 This index specifies the offense guideline section(s) in Chapter Two (Offense Conduct) applicable to the statute of conviction. If more than one guideline section is referenced for the particular statute, use the guideline most appropriate for the offense conduct charged in the count of which the defendant was convicted. See USSG §1B1.2 (Applicable Guidelines).
 
+Historical Note: Effective November 1, 1987. Amended effective November 1, 1989 (amendments 296 and 297); November 1, 1993 (amendment 496); November 1, 2000 (amendment 591); November 1, 2014 (amendment 781).
+
 | Statute | Guideline |
 | --- | --- |
 | 2 U.S.C. § 192 | 2J1.1, 2J1.5 |
@@ -213,7 +215,8 @@ This index specifies the offense guideline section(s) in Chapter Two (Offense Co
 | 18 U.S.C. § 113(a)(1) | 2A2.1, 2A3.1 |
 | 18 U.S.C. § 113(a)(2) | 2A2.2, 2A3.2, 2A3.3, 2A3.4 |
 | 18 U.S.C. § 113(a)(3) | 2A2.2 |
-| 18 U.S.C. § 113(a)(4) | 2A2.3 provisions only) 2A2.3 |
+| 18 U.S.C. § 113(a)(4) | 2A2.3 |
+| 18 U.S.C. § 113(a)(5) (Class A misdemeanor provisions only) | 2A2.3 |
 | 18 U.S.C. § 113(a)(6) | 2A2.2 |
 | 18 U.S.C. § 113(a)(7) | 2A2.3 |
 | 18 U.S.C. § 113(a)(8) | 2A2.2 |
@@ -284,8 +287,7 @@ This index specifies the offense guideline section(s) in Chapter Two (Offense Co
 | 18 U.S.C. § 351(c) | 2A2.1, 2A4.1 |
 | 18 U.S.C. § 351(d) | 2A1.5, 2A4.1 |
 | 18 U.S.C. § 351(e) | 2A2.2, 2A2.3 |
-| 18 U.S.C. § 371 | 2A1.5, 2C1.1 (if conspiracy to defraud by interference with governmental functions), 2K2.1 (if a conspiracy to violate |
-| 18 U.S.C. § 924(c)), | 2T1.9, 2X1.1 |
+| 18 U.S.C. § 371 | 2A1.5, 2C1.1 (if conspiracy to defraud by interference with governmental functions), 2K2.1 (if a conspiracy to violate 18 U.S.C. § 924(c)), 2T1.9, 2X1.1 |
 | 18 U.S.C. § 372 | 2X1.1 |
 | 18 U.S.C. § 373 | 2A1.5, 2X1.1 |
 | 18 U.S.C. § 401 | 2J1.1 |
@@ -474,7 +476,7 @@ This index specifies the offense guideline section(s) in Chapter Two (Offense Co
 | 18 U.S.C. § 933 | 2K2.1 |
 | 18 U.S.C. § 956 | 2A1.5, 2X1.1 |
 | 18 U.S.C. § 970(a) | 2B1.1, 2K1.4 |
-| 18 U.S.C. § 1001 | 2B1.1, 2J1.2 (when the statutory maximum term of eight years’ imprisonment applies because the matter relates to international terrorism or domestic terrorism, or to sex offenses under 18 U.S.C. title 18, United States |
+| 18 U.S.C. § 1001 | 2B1.1, 2J1.2 (when the statutory maximum term of eight years’ imprisonment applies because the matter relates to international terrorism or domestic terrorism, or to sex offenses under 18 U.S.C. § 1591 or chapters 109A, 109B, 110, or 117 of title 18, United States Code) |
 | 18 U.S.C. § 1002 | 2B1.1 |
 | 18 U.S.C. § 1003 | 2B1.1, 2B5.1 |
 | 18 U.S.C. § 1004 | 2B1.1 |
@@ -1052,7 +1054,8 @@ This index specifies the offense guideline section(s) in Chapter Two (Offense Co
 | 29 U.S.C. § 1149 | 2B1.1 |
 | 29 U.S.C. § 1851 | 2H4.2 |
 | 30 U.S.C. § 1461(a)(3), (4),(5),(7) | 2A2.4 |
-| 30 U.S.C. § 1463 | 2A2.4 (section 329 of the of 2001) 2C1.1 |
+| 30 U.S.C. § 1463 | 2A2.4 |
+| 31 U.S.C. § 5311 note (section 329 of the USA PATRIOT Act of 2001) | 2C1.1 |
 | 31 U.S.C. § 5313 | 2S1.3 |
 | 31 U.S.C. § 5314 | 2S1.3 |
 | 31 U.S.C. § 5316 | 2S1.3 |
@@ -1164,6 +1167,7 @@ This index specifies the offense guideline section(s) in Chapter Two (Offense Co
 | 46 U.S.C. § 70503 | 2D1.1 |
 | 46 U.S.C. § 70506(a) | 2D1.1 |
 | 46 U.S.C. § 70506(b) | 2D1.1 |
+| 46 U.S.C. App. § 1707a(f)(2) | 2B1.1 |
 | 47 U.S.C. § 223(a)(1)(C) | 2A6.1 |
 | 47 U.S.C. § 223(a)(1)(D) | 2A6.1 |
 | 47 U.S.C. § 223(a)(1)(E) | 2A6.1 |
@@ -1205,7 +1209,8 @@ This index specifies the offense guideline section(s) in Chapter Two (Offense Co
 | 49 U.S.C. § 60123(b) | 2B1.1, 2K1.4, 2M2.1, 2M2.3 |
 | 49 U.S.C. § 60123(d) | 2B1.1 |
 | 49 U.S.C. § 80116 | 2B1.1 |
-| 49 U.S.C. § 80501 | 2B1.1 committed prior to July 5, 1994) |
+| 49 U.S.C. § 80501 | 2B1.1 |
+| 49 U.S.C. App. § 1687(g) | 2B1.1 (for offenses committed prior to July 5, 1994) |
 | 50 U.S.C. § 783 | 2M3.3 |
 | 50 U.S.C. § 1705 | 2M5.1, 2M5.2, 2M5.3 |
 | 50 U.S.C. § 3121 | 2M3.9 |
@@ -1236,33 +1241,8 @@ This index specifies the offense guideline section(s) in Chapter Two (Offense Co
 | 52 U.S.C. § 30123 | 2C1.8 |
 | 52 U.S.C. § 30124(a) | 2C1.8 |
 | 52 U.S.C. § 30125 | 2C1.8 |
-| 52 U.S.C. § 30126 | 2C1.8 ments 62 and 63); October 15, 1988 (amendments 64 and 65); November 1, 1989 (amendments 297–301); November 1, (amendment 496); November 1, 1995 (amendment 534); November 1, 1996 (amendment 540); November 1, 1997 (amendment 575); November 1, 1998 (amendment 589); November 1, 2000 (amendment 592); May 1, 2001 (amend- ment 612); November 1, 2001 (amendments 617, 622, 626, 627, 628, 633, and 634); November 1, 2002 (amend- ments 637, 638, 639, and 646); January 25, 2003 (amendments 647 and 648); November 1, 2003 (amendments 653, (amendments 675 and 676); November 1, 2005 (amendments 677, 679,and 680); November 1, 2006 (amendments 685, ment 796); November 1, 2016 (amendments 800 and 804); November 1, 2018 (amendments 806, 812, and 813); No- vember 1, 2023 (amendments 815, 816, 819, and 824); November 1, 2024 (amendment 830); November 1, 2026 (amendments 842 and 843). |
+| 52 U.S.C. § 30126 | 2C1.8 |
 
-## Lines of the printed index not read as table rows
+## Historical Note
 
-The following lines of the Commission's PDF were not read as a row (continuation lines of a note, or an entry whose statute and guideline were split by the PDF layout). They are kept as printed.
-
-- 18 U.S.C. § 113(a)(5) (Class A misdemeanor
-- § 1591 or chapters 109A,
-- 109B, 110, or 117 of
-- Code)
-- 31 U.S.C. § 5311 note
-- USA PATRIOT Act
-- 46 U.S.C. App. §
-- 1707a(f)(2) 2B1.1
-- 49 U.S.C. App. §
-- 1687(g) 2B1.1 (for offenses
-- Historical
-- Note
-- Effective November 1, 1987. Amended effective January 15, 1988 (amendments 60 and 61); June 15, 1988 (amend-
-- 1990 (amendment 359); November 1, 1991 (amendment 421); November 1, 1992 (amendment 468); November 1, 1993
-- 654, 655, 656, 658, and 661); November 1, 2004 (amendments 664, 665, 666, 667, 669, and 674); October 24, 2005
-- 686, 687, 689, and 690); May 1, 2007 (amendment 697); November 1, 2007 (amendments 699, 700, 701, 703, 704, 705,
-- 707, 708, and 711); February 6, 2008 (amendment 714); November 1, 2008 (amendments 718, 720, 721, 724 and 725);
-- November 1, 2009 (amendments 727, 728, 729, 730, 731, 733, 736, and 737); November 1, 2010 (amendments 743,
-- 745, and 746); November 1, 2011 (amendments 749, 753, and 757); November 1, 2012 (amendments 765 and 769);
-- November 1, 2013 (amendments 772, 773, and 777); November 1, 2014 (amendment 781); November 1, 2015 (amend-
-
-## Source
-
-U.S. Sentencing Commission, Guidelines Manual (2026 edition, effective 2026-11-01), Appendix A: https://www.ussc.gov/sites/default/files/pdf/guidelines-manual/2026/APPENDIX_A.pdf
+Effective November 1, 1987. Amended effective January 15, 1988 (amendments 60 and 61); June 15, 1988 (amendments 62 and 63); October 15, 1988 (amendments 64 and 65); November 1, 1989 (amendments 297–301); November 1, 1990 (amendment 359); November 1, 1991 (amendment 421); November 1, 1992 (amendment 468); November 1, 1993 (amendment 496); November 1, 1995 (amendment 534); November 1, 1996 (amendment 540); November 1, 1997 (amendment 575); November 1, 1998 (amendment 589); November 1, 2000 (amendment 592); May 1, 2001 (amendment 612); November 1, 2001 (amendments 617, 622, 626, 627, 628, 633, and 634); November 1, 2002 (amendments 637, 638, 639, and 646); January 25, 2003 (amendments 647 and 648); November 1, 2003 (amendments 653, 654, 655, 656, 658, and 661); November 1, 2004 (amendments 664, 665, 666, 667, 669, and 674); October 24, 2005 (amendments 675 and 676); November 1, 2005 (amendments 677, 679, and 680); November 1, 2006 (amendments 685, 686, 687, 689, and 690); May 1, 2007 (amendment 697); November 1, 2007 (amendments 699, 700, 701, 703, 704, 705, 707, 708, and 711); February 6, 2008 (amendment 714); November 1, 2008 (amendments 718, 720, 721, 724 and 725); November 1, 2009 (amendments 727, 728, 729, 730, 731, 733, 736, and 737); November 1, 2010 (amendments 743, 745, and 746); November 1, 2011 (amendments 749, 753, and 757); November 1, 2012 (amendments 765 and 769); November 1, 2013 (amendments 772, 773, and 777); November 1, 2014 (amendment 781); November 1, 2015 (amendment 796); November 1, 2016 (amendments 800 and 804); November 1, 2018 (amendments 806, 812, and 813); November 1, 2023 (amendments 815, 816, 819, and 824); November 1, 2024 (amendment 830); November 1, 2026 (amendments 842 and 843).
