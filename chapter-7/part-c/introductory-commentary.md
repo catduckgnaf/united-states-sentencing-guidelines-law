@@ -11,7 +11,3 @@ If the court finds that the defendant violated a condition of supervised relea
 Because supervised release is intended to promote rehabilitation and ease the defendant’s transition back into the community, the Commission encourages courts—where possible—to consider a wide array of options to respond to non-compliant behavior and violations of the conditions of supervised release. These interim steps before revocation are intended to allow courts to address the defendant’s failure to comply with court-imposed conditions and to better address the needs of the defendant while also maintaining public safety. If revocation is mandated by statute or the court otherwise determines revocation to be appropriate, the sentence imposed upon revocation should be tailored to address the failure to abide by the conditions of the court-ordered supervision; imposition of an appropriate punishment for new criminal conduct is not the primary goal of a revocation sentence. The determination of the appropriate sentence on any new criminal conviction that is also a basis of the violation should be a separate determination for the court having jurisdiction over such conviction.
 
 Historical Note: Effective November 1, 2025 (amendment 835).
-
-## Source
-
-U.S. Sentencing Commission, Guidelines Manual (2026 edition, effective 2026-11-01), annotated: https://www.ussc.gov/guidelines/2026-guidelines-manual/annotated-2026-chapter-7
