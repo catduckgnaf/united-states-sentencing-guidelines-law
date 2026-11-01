@@ -11,7 +11,3 @@ Under 18 U.S.C. § 3584, the court, upon consideration of the factors set forth 
 This part is applicable in the case of a defendant on probation for a felony or Class A misdemeanor. Consistent with §1B1.9 (Class B or C Misdemeanors and Infractions), this part does not apply in the case of a defendant on probation for a Class B or C misdemeanor or an infraction.
 
 Historical Note: Effective November 1, 1990 (amendment 362). Amended effective November 1, 2025 (amendment 835).
-
-## Source
-
-U.S. Sentencing Commission, Guidelines Manual (2026 edition, effective 2026-11-01), annotated: https://www.ussc.gov/guidelines/2026-guidelines-manual/annotated-2026-chapter-7
