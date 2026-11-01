@@ -9,7 +9,3 @@ The Comprehensive Crime Control Act sets forth four purposes of sentencing. (See
 The specific factors included in §4A1.1 are consistent with the extant empirical research assessing correlates of recidivism and patterns of career criminal behavior. While empirical research has shown that other factors are correlated highly with the likelihood of recidivism, e.g., age and drug abuse, for policy reasons they were not included here at this time. The Commission has made no definitive judgment as to the reliability of the existing data. However, the Commission will review additional data insofar as they become available in the future.
 
 Historical Note: Effective November 1, 1987. Amended effective November 1, 2025 (amendment 836).
-
-## Source
-
-U.S. Sentencing Commission, Guidelines Manual (2026 edition, effective 2026-11-01), annotated: https://www.ussc.gov/guidelines/2026-guidelines-manual/annotated-2026-chapter-4
