@@ -11,7 +11,3 @@ By statute, sentencing courts must consider and balance a broad range of factors
 Congress charged the Commission with promulgating guidelines for sentencing courts to use in determining “whether to impose a sentence to probation, a fine, or a term of imprisonment” (see 28 U.S.C. § 994(a)(1)(A)). The provisions within Chapter Five, in combination, guide all aspects of determining the appropriate sentence under the guidelines, including the initial determination of sentence type. By clearly delineating the sentencing options available under the guidelines, the Commission intends for Part A of this chapter to assist courts in making this critical decision.
 
 Historical Note: Effective November 1, 2026 (amendment 841).
-
-## Source
-
-U.S. Sentencing Commission, Guidelines Manual (2026 edition, effective 2026-11-01), annotated: https://www.ussc.gov/guidelines/2026-guidelines-manual/annotated-2026-chapter-5
