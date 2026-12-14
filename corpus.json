@@ -1,0 +1,19 @@
+{
+  "corpus": "us/federal/sentencing-guidelines",
+  "path": "united-states/federal/sentencing-guidelines",
+  "name": "The U.S. Sentencing Guidelines Manual",
+  "label": "U.S. Sentencing Guidelines Manual",
+  "language": "en",
+  "coverage": "413 files dated 2026-11-01: 381 guideline sections (Chapters One to Eight), 31 part introductions, Appendix A statutory index (1233 rows)",
+  "history": "current-only",
+  "history_from": "2026-11-01",
+  "record_to": "2026-11-01",
+  "checked_on": "2026-12-13",
+  "in_force_trailer": "In-force",
+  "citation": {
+    "file": "(chapter-[0-9]/part-[a-z])/([0-9][A-Z][0-9]+\\.[0-9]+)\\.md",
+    "cites": "(USSG|U\\.S\\.S\\.G\\.|§§?|section|Guidelines?) ?§? ?{n}([^0-9]|$)",
+    "note": "A guideline is cited USSG §2D1.1, a policy statement USSG §5K2.0, p.s., commentary USSG §2D1.1, comment. (n.1), an amendment USSG App. C, amend. 123."
+  },
+  "record_note": "The 2026 edition of the Guidelines Manual (amendments effective 2026-11-01), taken from the Commission's annotated HTML chapters and Appendix A PDF at www.ussc.gov. Current text only: older editions are not included. Each file is one guideline section with its guideline text, commentary, application notes and background, and the Commission's amendment history by provision. Appendix B, Appendix C and the Appendix C amendments, Appendix D to G and the Chapter Five sentencing table graphic are not in this record. Sections 7A1.1 to 7A1.4 are deleted. The Commission publishes a new manual each 1 November, so check the manual on www.ussc.gov before relying on a citation."
+}
