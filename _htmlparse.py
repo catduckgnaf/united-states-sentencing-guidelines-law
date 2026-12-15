@@ -13,7 +13,9 @@ class P(HTMLParser):
     def flush(self):
         t=''.join(self.buf).replace('\xa0',' '); self.buf=[]
         t=re.sub(r'[ \t]+',' ',t).strip()
-        if t: self.lines.append(('T',t))
+        t=re.sub(r'(?:\s*\|\s*)+$','',t)  # empty trailing cells
+        t=re.sub(r'(?:\s*\|\s*){2,}',' | ',t)  # runs of empty cells
+        if t and t != '|': self.lines.append(('T',t))
     def handle_starttag(self,tag,attrs):
         a=dict(attrs); cls=a.get('class','') or ''
         self.stack.append((tag,cls))
@@ -28,6 +30,8 @@ class P(HTMLParser):
             return
         if tag=='br': self.flush()
         elif tag in BLOCK: self.flush()
+        elif tag in ('td','th') and ''.join(self.buf).strip():
+            self.buf.append(' | ')  # a table cell: keep the cells of a row apart (the loss and sentencing tables)
         if tag=='a' and 'ck-anchor' in cls: self.lines.append(('A',a.get('id','')))
     def handle_endtag(self,tag):
         if self.stack and self.stack[-1][0]==tag:

@@ -13,16 +13,26 @@ Commission's edition before relying on a citation.
   Each file separates the guideline text (`## Guideline`), the commentary and application notes (`## Commentary`), the background,
   the Commission's historical note, and the amendment history it prints for each provision.
 - `chapter-N/part-x/introductory-commentary.md`: a part's introductory commentary where the page has one.
-- `appendix-a/statutory-index.md`: Appendix A, the statutory index (statute to guideline sections).
+- `appendix-a/statutory-index.md`: Appendix A, the statutory index (statute to guideline sections), with its historical notes.
 - `corpus.json`: how global-law describes and cites this corpus.
 
 Edition: 2026 Guidelines Manual, amendments effective 2026-11-01. Current text only. Not included: Appendix B, Appendix C
-(amendments), Appendices D to G, and the Chapter Five sentencing table as a graphic (the table text on the page is kept).
+(amendments), Appendices D to G. The Sentencing Table of §5A1.1(c) is a Markdown table read from the Commission's Chapter Five PDF (the annotated page shows it as a picture); its zones are not shaded.
 Sections 7A1.1 to 7A1.4 are deleted.
+
+Tables in the text (the loss table of §2B1.1, the career offender tables of §4B1.1 and the others) keep one row per
+line with ` | ` between cells. The source link of each file is in its commit's `Source:` trailer, not in the text, so a
+new edition changes only the words the Commission changed.
 
 ## Citation form
 
 `USSG §2D1.1`, a policy statement `USSG §5K2.0, p.s.`, commentary `USSG §2D1.1, comment. (n.1)`, an amendment `USSG App. C, amend. 123`.
+
+## In global-law
+
+This repository is pinned in [lexifina/global-law](https://github.com/lexifina/global-law) as
+`united-states/federal/sentencing-guidelines` (lexifina/united-states-sentencing-guidelines-law is the copy it follows).
+Contributed by catduckgnaf (global-law issue #46).
 
 ## Licence
 
