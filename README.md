@@ -1,5 +1,7 @@
 # United States Sentencing Guidelines (law corpus)
 
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: global-law reads this repository at `united-states/federal/sentencing-guidelines/`. It is a repository of its own for now and will be merged into another federal repository later. Contributed by [catduckgnaf](https://github.com/catduckgnaf/united-states-sentencing-guidelines-law) (global-law issue #46).
+
 The U.S. Sentencing Guidelines Manual, one Markdown file per guideline section, in the layout that
 [lexifina/global-law](https://github.com/lexifina/global-law) reads as a corpus. Cite a guideline as `USSG §2D1.1`.
 
@@ -27,12 +29,6 @@ new edition changes only the words the Commission changed.
 ## Citation form
 
 `USSG §2D1.1`, a policy statement `USSG §5K2.0, p.s.`, commentary `USSG §2D1.1, comment. (n.1)`, an amendment `USSG App. C, amend. 123`.
-
-## In global-law
-
-This repository is pinned in [lexifina/global-law](https://github.com/lexifina/global-law) as
-`united-states/federal/sentencing-guidelines` (lexifina/united-states-sentencing-guidelines-law is the copy it follows).
-Contributed by catduckgnaf (global-law issue #46).
 
 ## Licence
 
