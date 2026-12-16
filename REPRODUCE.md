@@ -32,5 +32,5 @@ The history as contributed was kept, with two changes to identities only: the Co
 GitHub one (the builder had written an address that GitHub credits to an unrelated account). A correction commit then:
 kept table cells apart, cut the site's footer (HelpLine, address) off the last section of each page, added the Sentencing Table of §5A1.1(c) from the Chapter Five PDF (the page shows it as a picture), read Appendix A whole (1,236 rows: 4 entries had been dropped, 6 had run into the next, and one row was made from a fragment; the closing
 historical note was split between the last row and the unread lines), and took the `## Source` block out of the text.
-The Commission's Chapter Two, Part D page answered with a bot check on 2026-12-15, so its 23 files keep the contributed
-text (its table rows run the row number into the first line); the next build refreshes them.
+The Commission's Chapter Two, Part D page answered with a bot check on 2026-12-15. It loaded on 2026-12-16, and its files were rebuilt
+with table cells kept apart (23 files, 22 changed; no wording changed).
